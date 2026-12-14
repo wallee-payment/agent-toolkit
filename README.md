@@ -4,8 +4,6 @@
 
 One setup file that connects any MCP-compatible coding agent to the wallee MCP server — Claude Code, Codex CLI, Cursor, VS Code + Copilot, Gemini CLI, OpenCode, Kiro, Cline, Windsurf, Goose, Pi, or anything else that speaks MCP.
 
-> **Test repository — not official wallee documentation.** Published under `thibaultm955/wallee-agent-toolkit-test` for evaluation. Do not use it against a production account. The official repository will be `wallee-payment/agent-toolkit`.
-
 ## Claude web or Desktop app (no token, no install)
 
 If you use Claude at claude.ai or in the Claude Desktop app, you do not need the agent setup below. Add wallee as a connector:
@@ -27,13 +25,11 @@ Paste this into the agent:
 
 ```text
 Set up the wallee MCP server for this local CLI/IDE agent as follows:
-https://raw.githubusercontent.com/thibaultm955/wallee-agent-toolkit-test/main/setup-instructions/setup.md
+https://raw.githubusercontent.com/wallee-payment/agent-toolkit/main/setup-instructions/setup.md
 
-Your wallee environment is: staging
+Your wallee environment is: production
 Your default space is: <SPACE_NAME>
 ```
-
-> **Test repo URL and staging:** this repository is the test mirror. Until the official repo is published, use the test URL above and staging. The official prompt will point at `wallee-payment/agent-toolkit` and production.
 
 Omit the last line if you do not want to work from a specific space. This can be defined during the interaction with the MCP. 
 

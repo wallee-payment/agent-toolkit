@@ -1,19 +1,13 @@
 # Changelog
 
-## Unreleased
-
-- Put a self-contained **Claude web or Desktop** path at the top of the README, and state in `claude-app.md` that its steps need no helper, token, config edit or rules file. Token-related warnings now point only to the Claude Code and CLI/IDE path.
-- Retitle the local-agent prompt, point the test mirror at staging and the test raw URL, and keep the official target separate.
-- No changes to `setup.md`, the auth helper or the guarded-write rules.
-
 ## 1.0.5 — 2026-12-01
 
-- Make the client choice a mandatory first question in `setup.md`, with an explicit Claude Code branch: the Claude app's Settings → Connectors does not configure Claude Code.
-- Add the same pre-flight check to the English and German onboarding prompts.
+- Put a self-contained **Claude web or Desktop** path at the top of the README, and state in `claude-app.md` that its steps need no helper, token, config edit or rules file. Token-related warnings now point only to the Claude Code and CLI/IDE path.
+- Retitle the local-agent prompt so it leads with the official raw setup URL.
+- No changes to `setup.md`, the auth helper or the guarded-write rules.
 
 ## 1.0.4 — 2026-12-01
 
-- Mark the repository as a test mirror, not official wallee documentation, in the README and `SECURITY.md`.
 - Add a **Review before running** step to `setup.md`: syntax check, `--help`, and a metadata-only `start --dry-run` before the helper can register a client.
 - Make the rules-file append explicitly optional and consent-based.
 
