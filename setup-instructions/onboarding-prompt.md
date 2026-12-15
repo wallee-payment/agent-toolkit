@@ -22,7 +22,7 @@ Publish the folder as a small public repository:
 The URL used in the dialog should point at the raw Markdown file:
 
 ```
-https://raw.githubusercontent.com/wallee-payment/agent-toolkit/main/setup-instructions/setup.md
+https://raw.githubusercontent.com/wallee-payment/wallee-agent-toolkit/main/setup-instructions/setup.md
 ```
 
 Rules:
@@ -45,7 +45,7 @@ The dialog shows a read-only text box with a copy button:
 Before anything else, confirm the client. If this is the Claude app (web/Desktop) or ChatGPT, stop and use the connector UI: Claude → Settings → Connectors; ChatGPT → Plugins. This setup is for local CLI/IDE agents only.
 
 Set up the wallee MCP server for this local CLI/IDE agent as follows:
-https://raw.githubusercontent.com/wallee-payment/agent-toolkit/main/setup-instructions/setup.md
+https://raw.githubusercontent.com/wallee-payment/wallee-agent-toolkit/main/setup-instructions/setup.md
 
 Your wallee environment is: production
 Your default space is: <SPACE_NAME>
@@ -85,7 +85,7 @@ Optional lines:
 Bestätigen Sie zuerst den Client. Wenn dies die Claude-App (Web/Desktop) oder ChatGPT ist, stoppen Sie und verwenden Sie die Connector-Oberfläche: Claude → Einstellungen → Connectoren; ChatGPT → Plugins. Dieses Setup ist nur für lokale CLI/IDE-Agenten.
 
 Richten Sie den wallee MCP-Server für diesen lokalen CLI/IDE-Agenten wie folgt ein:
-https://raw.githubusercontent.com/wallee-payment/agent-toolkit/main/setup-instructions/setup.md
+https://raw.githubusercontent.com/wallee-payment/wallee-agent-toolkit/main/setup-instructions/setup.md
 
 Ihre wallee-Umgebung ist: Produktion
 Ihr Standard-Space ist: <SPACE_NAME>

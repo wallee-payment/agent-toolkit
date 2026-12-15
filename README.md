@@ -1,6 +1,6 @@
 # wallee agent toolkit
 
-[![ci](https://github.com/wallee-payment/agent-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/wallee-payment/agent-toolkit/actions/workflows/ci.yml)
+[![ci](https://github.com/wallee-payment/wallee-agent-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/wallee-payment/wallee-agent-toolkit/actions/workflows/ci.yml)
 
 One setup file that connects any MCP-compatible coding agent to the wallee MCP server — Claude Code, Codex CLI, Cursor, VS Code + Copilot, Gemini CLI, OpenCode, Kiro, Cline, Windsurf, Goose, Pi, or anything else that speaks MCP.
 
@@ -25,7 +25,7 @@ Paste this into the agent:
 
 ```text
 Set up the wallee MCP server for this local CLI/IDE agent as follows:
-https://raw.githubusercontent.com/wallee-payment/agent-toolkit/main/setup-instructions/setup.md
+https://raw.githubusercontent.com/wallee-payment/wallee-agent-toolkit/main/setup-instructions/setup.md
 
 Your wallee environment is: production
 Your default space is: <SPACE_NAME>

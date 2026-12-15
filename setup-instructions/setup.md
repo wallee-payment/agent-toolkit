@@ -194,8 +194,8 @@ The helper is a single Node.js file. It contains no credentials. It talks only t
 If this file was fetched from a URL, resolve the helper relative to it. For example:
 
 ```
-https://raw.githubusercontent.com/wallee-payment/agent-toolkit/main/setup-instructions/setup.md
--> https://raw.githubusercontent.com/wallee-payment/agent-toolkit/main/scripts/wallee-mcp-auth.mjs
+https://raw.githubusercontent.com/wallee-payment/wallee-agent-toolkit/main/setup-instructions/setup.md
+-> https://raw.githubusercontent.com/wallee-payment/wallee-agent-toolkit/main/scripts/wallee-mcp-auth.mjs
 ```
 
 If this file is already on disk, copy the sibling `scripts/wallee-mcp-auth.mjs`.
